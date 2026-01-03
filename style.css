@@ -1,0 +1,56 @@
+
+.hiro-heading{
+    text-align: center;
+    font-size: 45px;
+}
+
+.top-sectio{
+    padding: 50px 50px;
+    background-color: rgb(201, 214, 214);
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    font-size: 52px;
+}
+
+.section-two{
+    padding: 50px 50px;
+    background: rebeccapurple;
+    color: aliceblue;
+
+}
+
+.imges{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px;
+}
+.img1{
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+
+.btn{
+    padding: 10px 25px;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    border: none;
+    border-radius: 7px
+}
+
+.btn:hover{
+    background-color: red;
+    color: aliceblue;
+    border: none;
+    transition: all 0.3;
+}
+
+.headding-fr{
+    text-align: center;
+    font-size: 25px;
+}
